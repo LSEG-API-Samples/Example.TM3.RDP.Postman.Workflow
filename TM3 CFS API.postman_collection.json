@@ -1,0 +1,591 @@
+{
+	"info": {
+		"_postman_id": "776998e4-e0ea-4a77-a610-50dbb2745935",
+		"name": "TM3 CFS API",
+		"description": "# Overview\n\nCollection of RDP CFS API Postman calls for the heMunicipal Market Monitor (TM3) bulk file.\n\n# What is CFS?\n\n**Client File Store (CFS)** aka File Distribution is a capability of the Delivery Platform (aka Data Platform, RDP) that provides authorization and enables access to content files stored in publisher-supplied repository. CFS defines content ownership that publisher are isolated. And subscribers can trust the source of content.\n\nCFS provides bucket and file-set to organize files to simplify the interaction with publishers or subscribers. CFS doesn't store file directly. Actual files are store in publisher-supplied. AWS S3 only one type storage that supported by current CFS.\n\n# Set-up\n\nAfter importing the collection, edit the variables of this collection to set your RDP credentials.\n\nFor simplicity, the following variables have been defined supporting OAuth authentication available within the platform. Based on the authentication IDs provided to you, set the following variables:\n\n- **USERNAME**\n    \n    - Machine ID (OAuth Password Grant)\n        \n- **PASSWORD**\n    \n    - Password (OAuth Password Grant)\n        \n- **APP_KEY**\n    \n    - Application Key\n        \n- **PACKAGE_ID**\n    \n    - Your TM3 file Package ID, please contact your LSEG representative.\n        \n\n**\\*Note**\\*\n\n- The APP_KEY is a unique ID defined for an application making the request. Users can generate/manage their AppKey's [here](http://amers1-apps.platform.refinitiv.com/apps/appkeygenerator).\n    \n- TM3 bucketname is always **bulk-Custom.**\n    \n\n# Running the calls\n\n- After setting your above credentials, the first step is to create a token required by the gateway giving you access to data services. To do this, run the following collection:\n    \n    - **Get Access Token using Password Grant**\n        \n- Finally, run the desired examples available within this collection\n    \n\n**\\*Note**\\*\n\nWhen running the above collection, this will initially generate your token required for subsequent data calls into platform. However, this token is short-lived, i.e. \\~10 minutes. As a result, you may need to refresh your token for continued use. To do this, run the R**efresh Access Token using Refresh Token** call. It is also important to note this is best practices to perform a token refresh for resource management.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41641458"
+	},
+	"item": [
+		{
+			"name": "Step 1: Get Access Token using Password Grant (Machine ID)",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"if (pm.response.code === 200) {",
+							"    var jsonData = pm.response.json();",
+							"    // Support for different POSTMAN versions (backwards compatibility)",
+							"    pm.environment.set(\"ACCESS_TOKEN\", jsonData.access_token);",
+							"    pm.environment.set(\"REFRESH_TOKEN\", jsonData.refresh_token);",
+							"    pm.environment.set(\"EXPIRES_IN\", jsonData.expires_in);",
+							"}",
+							"else {",
+							"    console.log(\"Request failed with status code: \", pm.response.code);",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				},
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{ACCESS_TOKEN}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "username",
+							"value": "{{USERNAME}}",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "{{PASSWORD}}",
+							"type": "text"
+						},
+						{
+							"key": "grant_type",
+							"value": "password",
+							"type": "text"
+						},
+						{
+							"key": "scope",
+							"value": "trapi",
+							"type": "text"
+						},
+						{
+							"key": "takeExclusiveSignOnControl",
+							"value": "true",
+							"type": "text"
+						},
+						{
+							"key": "client_id",
+							"value": "{{APP_KEY}}",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{RDP_HOST}}/auth/oauth2/{{RDP_VERSION}}/token",
+					"protocol": "https",
+					"host": [
+						"{{RDP_HOST}}"
+					],
+					"path": [
+						"auth",
+						"oauth2",
+						"{{RDP_VERSION}}",
+						"token"
+					]
+				},
+				"description": "Gets the Access and Refresh tokens"
+			},
+			"response": []
+		},
+		{
+			"name": "Step 2: Listing the FileSets using the Bucket Name and Package ID modifiedSince",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"if (pm.response.code === 200) {\r",
+							"    var jsonData = pm.response.json();\r",
+							"    console.log(\"Setting packageId to the first one\");\r",
+							"    pm.environment.set(\"FILE_ID\", jsonData.value[0].files[0]);\r",
+							"    if(jsonData.hasOwnProperty('@nextLink')){\r",
+							"        pm.environment.set(\"NEXT_LINK\",jsonData['@nextLink']);\r",
+							"        console.log(`nextLini is ${jsonData['@nextLink']}`);\r",
+							"    }\r",
+							"}\r",
+							"else {\r",
+							"    console.log(\"Request failed with status code: \", pm.response.code);\r",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{ACCESS_TOKEN}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{RDP_HOST}}/file-store/{{RDP_VERSION}}/file-sets?packageId={{PACKAGE_ID}}&pageSize=100&modifiedSince=2025-09-12T12:00:00Z&bucket=bulk-Custom",
+					"protocol": "https",
+					"host": [
+						"{{RDP_HOST}}"
+					],
+					"path": [
+						"file-store",
+						"{{RDP_VERSION}}",
+						"file-sets"
+					],
+					"query": [
+						{
+							"key": "packageId",
+							"value": "{{PACKAGE_ID}}"
+						},
+						{
+							"key": "createdSince",
+							"value": "2025-05-13T12:00:00Z",
+							"disabled": true
+						},
+						{
+							"key": "pageSize",
+							"value": "100"
+						},
+						{
+							"key": "modifiedSince",
+							"value": "2025-09-12T12:00:00Z"
+						},
+						{
+							"key": "bucket",
+							"value": "bulk-Custom"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Step 2 (Optional): Listing the FileSets using the Bucket Name and Package ID - pageSize",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"if (pm.response.code === 200) {\r",
+							"    var jsonData = pm.response.json();\r",
+							"    console.log(\"Setting packageId to the first one\");\r",
+							"    pm.environment.set(\"FILE_ID\", jsonData.value[0].files[0]);\r",
+							"    if(jsonData.hasOwnProperty('@nextLink')){\r",
+							"        pm.environment.set(\"NEXT_LINK\",jsonData['@nextLink']);\r",
+							"        console.log(`nextLini is ${jsonData['@nextLink']}`);\r",
+							"    }\r",
+							"}\r",
+							"else {\r",
+							"    console.log(\"Request failed with status code: \", pm.response.code);\r",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{ACCESS_TOKEN}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{RDP_HOST}}/file-store/{{RDP_VERSION}}/file-sets?bucket=bulk-Custom&packageId={{PACKAGE_ID}}&pageSize={{PAGE_SIZE}}",
+					"protocol": "https",
+					"host": [
+						"{{RDP_HOST}}"
+					],
+					"path": [
+						"file-store",
+						"{{RDP_VERSION}}",
+						"file-sets"
+					],
+					"query": [
+						{
+							"key": "bucket",
+							"value": "bulk-Custom"
+						},
+						{
+							"key": "packageId",
+							"value": "{{PACKAGE_ID}}"
+						},
+						{
+							"key": "pageSize",
+							"value": "{{PAGE_SIZE}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Step 2 (Optional): Listing the FileSets using the Bucket Name and Package ID - Next Page",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"if (pm.response.code === 200) {\r",
+							"    var jsonData = pm.response.json();\r",
+							"    console.log(\"Setting packageId to the first one\");\r",
+							"    pm.environment.set(\"FILE_ID\", jsonData.value[0].files[0]);\r",
+							"    if(jsonData.hasOwnProperty('@nextLink')){\r",
+							"        pm.environment.set(\"NEXT_LINK\",jsonData['@nextLink']);\r",
+							"        console.log(`nextLini is ${jsonData['@nextLink']}`);\r",
+							"    }\r",
+							"}\r",
+							"else {\r",
+							"    console.log(\"Request failed with status code: \", pm.response.code);\r",
+							"}"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{ACCESS_TOKEN}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{RDP_HOST}}/{{NEXT_LINK}}",
+					"protocol": "https",
+					"host": [
+						"{{RDP_HOST}}"
+					],
+					"path": [
+						"{{NEXT_LINK}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Step 3: Get the file URL on the Cloud",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"if (pm.response.code === 200) {\r",
+							"    var jsonData = pm.response.json();\r",
+							"    // Support for different POSTMAN versions (backwards compatibility)\r",
+							"    pm.environment.set(\"FILE_URL\", jsonData.url);\r",
+							"}\r",
+							"else {\r",
+							"    console.log(\"Request failed with status code: \", pm.response.code);\r",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{ACCESS_TOKEN}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{RDP_HOST}}/file-store/{{RDP_VERSION}}/files/{{FILE_ID}}/stream?doNotRedirect=true",
+					"protocol": "https",
+					"host": [
+						"{{RDP_HOST}}"
+					],
+					"path": [
+						"file-store",
+						"{{RDP_VERSION}}",
+						"files",
+						"{{FILE_ID}}",
+						"stream"
+					],
+					"query": [
+						{
+							"key": "doNotRedirect",
+							"value": "true"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Step 3 (Optional): Get the file URL  direct",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{ACCESS_TOKEN}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{RDP_HOST}}/file-store/{{RDP_VERSION}}/files/{{FILE_ID}}/stream",
+					"protocol": "https",
+					"host": [
+						"{{RDP_HOST}}"
+					],
+					"path": [
+						"file-store",
+						"{{RDP_VERSION}}",
+						"files",
+						"{{FILE_ID}}",
+						"stream"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Step 4: Download a file",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{FILE_URL}}",
+					"host": [
+						"{{FILE_URL}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Step 5: Refresh Access Token using Refresh Token",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"if (pm.response.code === 200) {",
+							"    var jsonData = pm.response.json();",
+							"    // Support for different POSTMAN versions (backwards compatibility)",
+							"    pm.environment.set(\"ACCESS_TOKEN\", jsonData.access_token);",
+							"    pm.environment.set(\"REFRESH_TOKEN\", jsonData.refresh_token);",
+							"    pm.environment.set(\"EXPIRES_IN\", jsonData.expires_in);",
+							"}",
+							"else {",
+							"    console.log(\"Request failed with status code: \", pm.response.code);",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "refresh_token",
+							"value": "{{REFRESH_TOKEN}}",
+							"type": "text"
+						},
+						{
+							"key": "client_id",
+							"value": "{{APP_KEY}}",
+							"type": "text"
+						},
+						{
+							"key": "grant_type",
+							"value": "refresh_token",
+							"type": "text"
+						},
+						{
+							"key": "username",
+							"value": "{{USERNAME}}",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{RDP_HOST}}/auth/oauth2/{{RDP_VERSION}}/token",
+					"protocol": "https",
+					"host": [
+						"{{RDP_HOST}}"
+					],
+					"path": [
+						"auth",
+						"oauth2",
+						"{{RDP_VERSION}}",
+						"token"
+					]
+				},
+				"description": "Gets the Access and Refresh tokens, using a previous refresh token"
+			},
+			"response": []
+		},
+		{
+			"name": "Step 6: Revoke Access Token",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"if (pm.response.code === 200) {",
+							"   console.log(\"Request successful \");",
+							"}",
+							"else {",
+							"    console.log(\"Request failed with status code: \", pm.response.code);",
+							"}",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				},
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "{{APP_KEY}}",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "token",
+							"value": "{{ACCESS_TOKEN}}",
+							"type": "text"
+						},
+						{
+							"key": "token_type_hint",
+							"value": "access_token",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{RDP_HOST}}/auth/oauth2/v1/revoke",
+					"protocol": "https",
+					"host": [
+						"{{RDP_HOST}}"
+					],
+					"path": [
+						"auth",
+						"oauth2",
+						"v1",
+						"revoke"
+					]
+				},
+				"description": "Gets the Access and Refresh tokens"
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}

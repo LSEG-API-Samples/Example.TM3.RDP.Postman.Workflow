@@ -1,0 +1,1805 @@
+{
+    "value": [
+        {
+            "id": "41e8-b461-ad46ca0b-bbf8-cf6171fcfb4b",
+            "name": "TESTDEVDATALIBRARY2025-09-12T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "45b8-da3e-12c87cd3-90aa-2eedd4ffc601"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-12T11:00:00Z",
+            "contentTo": "2025-09-12T13:00:00Z",
+            "availableFrom": "2025-09-12T13:01:17Z",
+            "availableTo": "2026-03-12T13:01:16Z",
+            "status": "READY",
+            "created": "2025-09-12T13:01:17Z",
+            "modified": "2025-09-12T13:01:19Z"
+        },
+        {
+            "id": "46a6-1023-c8c8b578-8acc-099e8307a6dc",
+            "name": "TESTDEVDATALIBRARY2025-09-12T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4e24-0015-1b5f5321-ae10-c129e93d3b7d"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-12T13:00:00Z",
+            "contentTo": "2025-09-12T15:00:00Z",
+            "availableFrom": "2025-09-12T15:02:12Z",
+            "availableTo": "2026-03-12T15:02:12Z",
+            "status": "READY",
+            "created": "2025-09-12T15:02:12Z",
+            "modified": "2025-09-12T15:02:15Z"
+        },
+        {
+            "id": "4aed-3224-cdd0d4d7-a49a-b7da7c90cffb",
+            "name": "TESTDEVDATALIBRARY2025-09-12T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4a73-df2b-465698a8-a7c0-417899a22cea"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-12T15:00:00Z",
+            "contentTo": "2025-09-12T17:00:00Z",
+            "availableFrom": "2025-09-12T17:01:38Z",
+            "availableTo": "2026-03-12T17:01:38Z",
+            "status": "READY",
+            "created": "2025-09-12T17:01:38Z",
+            "modified": "2025-09-12T17:01:41Z"
+        },
+        {
+            "id": "443d-2f4d-c0c8abda-ab12-c28ba99d9b1c",
+            "name": "TESTDEVDATALIBRARY2025-09-12T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4e0d-eb5a-2458819e-a365-743f629d8852"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-12T17:00:00Z",
+            "contentTo": "2025-09-12T19:00:00Z",
+            "availableFrom": "2025-09-12T19:01:26Z",
+            "availableTo": "2026-03-12T19:01:26Z",
+            "status": "READY",
+            "created": "2025-09-12T19:01:26Z",
+            "modified": "2025-09-12T19:01:29Z"
+        },
+        {
+            "id": "4236-cdfa-c1e95aca-898f-02c484b405b2",
+            "name": "TESTDEVDATALIBRARY2025-09-12T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "465f-1978-b82989ff-b3bf-496a07905f81"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-12T19:00:00Z",
+            "contentTo": "2025-09-12T21:00:00Z",
+            "availableFrom": "2025-09-12T21:01:52Z",
+            "availableTo": "2026-03-12T21:01:52Z",
+            "status": "READY",
+            "created": "2025-09-12T21:01:52Z",
+            "modified": "2025-09-12T21:01:55Z"
+        },
+        {
+            "id": "4569-1eac-247c21af-8d6f-a3f74fb3adc1",
+            "name": "TESTDEVDATALIBRARY2025-09-15T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4a61-f21c-08f2f565-88b1-40218129f1bd"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-12T21:00:00Z",
+            "contentTo": "2025-09-15T11:00:00Z",
+            "availableFrom": "2025-09-15T11:01:46Z",
+            "availableTo": "2026-03-15T11:01:45Z",
+            "status": "READY",
+            "created": "2025-09-15T11:01:46Z",
+            "modified": "2025-09-15T11:01:48Z"
+        },
+        {
+            "id": "41d6-4c1d-529a25f4-8441-9ef8a9861262",
+            "name": "TESTDEVDATALIBRARY2025-09-15T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4823-299d-883396bb-80a7-650e00cf932b"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-15T11:00:00Z",
+            "contentTo": "2025-09-15T13:00:00Z",
+            "availableFrom": "2025-09-15T13:01:14Z",
+            "availableTo": "2026-03-15T13:01:14Z",
+            "status": "READY",
+            "created": "2025-09-15T13:01:14Z",
+            "modified": "2025-09-15T13:01:17Z"
+        },
+        {
+            "id": "4ac5-26dd-a55d5b94-9293-1888ff0dc556",
+            "name": "TESTDEVDATALIBRARY2025-09-15T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "474e-0b47-26027c45-bcdf-0504a9cfb6c2"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-15T13:00:00Z",
+            "contentTo": "2025-09-15T15:00:00Z",
+            "availableFrom": "2025-09-15T15:01:18Z",
+            "availableTo": "2026-03-15T15:01:18Z",
+            "status": "READY",
+            "created": "2025-09-15T15:01:18Z",
+            "modified": "2025-09-15T15:01:21Z"
+        },
+        {
+            "id": "437e-f8ff-cda0d848-8cf3-6bd53cb40342",
+            "name": "TESTDEVDATALIBRARY2025-09-15T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "423b-785e-50be5907-9265-843fb4e00316"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-15T15:00:00Z",
+            "contentTo": "2025-09-15T17:00:00Z",
+            "availableFrom": "2025-09-15T17:02:13Z",
+            "availableTo": "2026-03-15T17:02:13Z",
+            "status": "READY",
+            "created": "2025-09-15T17:02:13Z",
+            "modified": "2025-09-15T17:02:16Z"
+        },
+        {
+            "id": "4b11-9512-34e7de1f-a3ed-e1f00337b1fb",
+            "name": "TESTDEVDATALIBRARY2025-09-15T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "43cd-0268-948eb96f-95c2-9fbe8016d689"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-15T17:00:00Z",
+            "contentTo": "2025-09-15T19:00:00Z",
+            "availableFrom": "2025-09-15T19:01:56Z",
+            "availableTo": "2026-03-15T19:01:55Z",
+            "status": "READY",
+            "created": "2025-09-15T19:01:56Z",
+            "modified": "2025-09-15T19:01:58Z"
+        },
+        {
+            "id": "44fa-b703-181616a4-b036-d7ca0745794d",
+            "name": "TESTDEVDATALIBRARY2025-09-15T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4c56-671d-1bcb0391-a542-52fa94944def"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-15T19:00:00Z",
+            "contentTo": "2025-09-15T21:00:00Z",
+            "availableFrom": "2025-09-15T21:01:54Z",
+            "availableTo": "2026-03-15T21:01:53Z",
+            "status": "READY",
+            "created": "2025-09-15T21:01:54Z",
+            "modified": "2025-09-15T21:01:57Z"
+        },
+        {
+            "id": "48fe-ab88-fa047342-9e7b-b8006c6cbb3f",
+            "name": "TESTDEVDATALIBRARY2025-09-16T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4b73-54ec-d5800507-8b97-635247052ae6"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-15T21:00:00Z",
+            "contentTo": "2025-09-16T11:00:00Z",
+            "availableFrom": "2025-09-16T11:01:40Z",
+            "availableTo": "2026-03-16T11:01:40Z",
+            "status": "READY",
+            "created": "2025-09-16T11:01:40Z",
+            "modified": "2025-09-16T11:01:43Z"
+        },
+        {
+            "id": "4422-c52b-2dd08747-80ed-54289deff7b9",
+            "name": "TESTDEVDATALIBRARY2025-09-16T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4839-d26e-9f1eab68-aa8a-7abaf9083e2d"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-16T11:00:00Z",
+            "contentTo": "2025-09-16T13:00:00Z",
+            "availableFrom": "2025-09-16T13:01:18Z",
+            "availableTo": "2026-03-16T13:01:18Z",
+            "status": "READY",
+            "created": "2025-09-16T13:01:18Z",
+            "modified": "2025-09-16T13:01:21Z"
+        },
+        {
+            "id": "4fc3-be23-bb7f1f1c-87a2-2b7c36c1cc58",
+            "name": "TESTDEVDATALIBRARY2025-09-16T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "477d-7920-9ae5cb3f-8860-87c888ee13b8"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-16T13:00:00Z",
+            "contentTo": "2025-09-16T15:00:00Z",
+            "availableFrom": "2025-09-16T15:01:18Z",
+            "availableTo": "2026-03-16T15:01:17Z",
+            "status": "READY",
+            "created": "2025-09-16T15:01:18Z",
+            "modified": "2025-09-16T15:01:21Z"
+        },
+        {
+            "id": "400b-8bb5-f81cf6be-8b5c-43ad1ff03388",
+            "name": "TESTDEVDATALIBRARY2025-09-16T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "494a-29a3-2b8448a9-8af5-b04afbd00b0c"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-16T15:00:00Z",
+            "contentTo": "2025-09-16T17:00:00Z",
+            "availableFrom": "2025-09-16T17:01:45Z",
+            "availableTo": "2026-03-16T17:01:45Z",
+            "status": "READY",
+            "created": "2025-09-16T17:01:45Z",
+            "modified": "2025-09-16T17:01:48Z"
+        },
+        {
+            "id": "4d39-e8bf-eea828ee-9fd7-0ef1a3c609a7",
+            "name": "TESTDEVDATALIBRARY2025-09-16T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "40ba-005a-654ee9f0-87ae-6bada9551267"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-16T17:00:00Z",
+            "contentTo": "2025-09-16T19:00:00Z",
+            "availableFrom": "2025-09-16T19:01:36Z",
+            "availableTo": "2026-03-16T19:01:36Z",
+            "status": "READY",
+            "created": "2025-09-16T19:01:36Z",
+            "modified": "2025-09-16T19:01:39Z"
+        },
+        {
+            "id": "49b8-5ea8-4fa9ed26-bde7-338d57a6cca2",
+            "name": "TESTDEVDATALIBRARY2025-09-16T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "45cf-0625-ce12ad81-94fb-d6393f22f7c3"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-16T19:00:00Z",
+            "contentTo": "2025-09-16T21:00:00Z",
+            "availableFrom": "2025-09-16T21:01:41Z",
+            "availableTo": "2026-03-16T21:01:41Z",
+            "status": "READY",
+            "created": "2025-09-16T21:01:41Z",
+            "modified": "2025-09-16T21:01:44Z"
+        },
+        {
+            "id": "4581-cdc1-0ae7cb01-bdf9-b65780ba3585",
+            "name": "TESTDEVDATALIBRARY2025-09-17T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4586-e115-1ff46bd6-91ab-118fb9f36b11"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-16T21:00:00Z",
+            "contentTo": "2025-09-17T11:00:00Z",
+            "availableFrom": "2025-09-17T11:02:12Z",
+            "availableTo": "2026-03-17T11:02:12Z",
+            "status": "READY",
+            "created": "2025-09-17T11:02:12Z",
+            "modified": "2025-09-17T11:02:15Z"
+        },
+        {
+            "id": "4c1b-0836-6f1bc546-a534-6e58ec30ce1b",
+            "name": "TESTDEVDATALIBRARY2025-09-17T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4553-7a56-1d7c26ff-ba34-695be53201b4"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-17T11:00:00Z",
+            "contentTo": "2025-09-17T13:00:00Z",
+            "availableFrom": "2025-09-17T13:01:16Z",
+            "availableTo": "2026-03-17T13:01:16Z",
+            "status": "READY",
+            "created": "2025-09-17T13:01:16Z",
+            "modified": "2025-09-17T13:01:19Z"
+        },
+        {
+            "id": "421c-07be-31eb6261-9eb5-077bcf49ee5d",
+            "name": "TESTDEVDATALIBRARY2025-09-17T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "410f-b36d-f3dabdb4-8890-86c7ac80e447"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-17T13:00:00Z",
+            "contentTo": "2025-09-17T15:00:00Z",
+            "availableFrom": "2025-09-17T15:01:33Z",
+            "availableTo": "2026-03-17T15:01:33Z",
+            "status": "READY",
+            "created": "2025-09-17T15:01:33Z",
+            "modified": "2025-09-17T15:01:36Z"
+        },
+        {
+            "id": "4aef-d44a-a333fe04-b1f8-7d6f9fa4e4de",
+            "name": "TESTDEVDATALIBRARY2025-09-17T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4ee5-3fe4-cf1fd045-adbc-65b8db4cc26a"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-17T15:00:00Z",
+            "contentTo": "2025-09-17T17:00:00Z",
+            "availableFrom": "2025-09-17T17:01:36Z",
+            "availableTo": "2026-03-17T17:01:36Z",
+            "status": "READY",
+            "created": "2025-09-17T17:01:36Z",
+            "modified": "2025-09-17T17:01:39Z"
+        },
+        {
+            "id": "4a16-dc91-32b5fb45-90c9-699e029deb2b",
+            "name": "TESTDEVDATALIBRARY2025-09-17T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "45b2-b75d-694ef9d1-9236-92bb86195c6a"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-17T17:00:00Z",
+            "contentTo": "2025-09-17T19:00:00Z",
+            "availableFrom": "2025-09-17T19:01:38Z",
+            "availableTo": "2026-03-17T19:01:38Z",
+            "status": "READY",
+            "created": "2025-09-17T19:01:38Z",
+            "modified": "2025-09-17T19:01:41Z"
+        },
+        {
+            "id": "485c-48fa-7096e766-a689-e8d6aef9c527",
+            "name": "TESTDEVDATALIBRARY2025-09-17T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "47bd-d0bc-46592977-a473-a47a1b7a10cd"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-17T19:00:00Z",
+            "contentTo": "2025-09-17T21:00:00Z",
+            "availableFrom": "2025-09-17T21:02:12Z",
+            "availableTo": "2026-03-17T21:02:11Z",
+            "status": "READY",
+            "created": "2025-09-17T21:02:12Z",
+            "modified": "2025-09-17T21:02:14Z"
+        },
+        {
+            "id": "4823-680a-8204fd5a-823d-edc1d10ce597",
+            "name": "TESTDEVDATALIBRARY2025-09-18T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4191-f389-42196f4f-9005-22aa79b2b732"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-17T21:00:00Z",
+            "contentTo": "2025-09-18T11:00:00Z",
+            "availableFrom": "2025-09-18T11:01:55Z",
+            "availableTo": "2026-03-18T11:01:55Z",
+            "status": "READY",
+            "created": "2025-09-18T11:01:55Z",
+            "modified": "2025-09-18T11:01:58Z"
+        },
+        {
+            "id": "4c0c-df55-a330e83e-97c6-46630f39c762",
+            "name": "TESTDEVDATALIBRARY2025-09-18T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4ead-844b-17583178-914e-13d2f92c77c9"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-18T11:00:00Z",
+            "contentTo": "2025-09-18T13:00:00Z",
+            "availableFrom": "2025-09-18T13:01:21Z",
+            "availableTo": "2026-03-18T13:01:21Z",
+            "status": "READY",
+            "created": "2025-09-18T13:01:21Z",
+            "modified": "2025-09-18T13:01:24Z"
+        },
+        {
+            "id": "4e8c-96bb-dbfade40-9ed7-15549f1be77d",
+            "name": "TESTDEVDATALIBRARY2025-09-18T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "43d0-bdcf-4b0f65ce-a338-156134c4eae3"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-18T13:00:00Z",
+            "contentTo": "2025-09-18T15:00:00Z",
+            "availableFrom": "2025-09-18T15:01:18Z",
+            "availableTo": "2026-03-18T15:01:18Z",
+            "status": "READY",
+            "created": "2025-09-18T15:01:18Z",
+            "modified": "2025-09-18T15:01:21Z"
+        },
+        {
+            "id": "49a4-b35f-bd168880-9496-fde61dcfa0b8",
+            "name": "TESTDEVDATALIBRARY2025-09-18T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4950-f4de-847792fd-8c00-7ca8a40b76e1"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-18T15:00:00Z",
+            "contentTo": "2025-09-18T17:00:00Z",
+            "availableFrom": "2025-09-18T17:01:33Z",
+            "availableTo": "2026-03-18T17:01:33Z",
+            "status": "READY",
+            "created": "2025-09-18T17:01:33Z",
+            "modified": "2025-09-18T17:01:36Z"
+        },
+        {
+            "id": "46a1-9299-df503f85-a7d7-20ae6fab29bb",
+            "name": "TESTDEVDATALIBRARY2025-09-18T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4dce-cf14-1828da6e-acec-8a4dfbfd011c"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-18T17:00:00Z",
+            "contentTo": "2025-09-18T19:00:00Z",
+            "availableFrom": "2025-09-18T19:01:46Z",
+            "availableTo": "2026-03-18T19:01:46Z",
+            "status": "READY",
+            "created": "2025-09-18T19:01:46Z",
+            "modified": "2025-09-18T19:01:49Z"
+        },
+        {
+            "id": "46be-16bf-9fcdb748-a1f6-28a795a32e28",
+            "name": "TESTDEVDATALIBRARY2025-09-18T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "45b8-6ad0-9d11928f-b11e-1d9a1e2d1c72"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-18T19:00:00Z",
+            "contentTo": "2025-09-18T21:00:00Z",
+            "availableFrom": "2025-09-18T21:01:51Z",
+            "availableTo": "2026-03-18T21:01:51Z",
+            "status": "READY",
+            "created": "2025-09-18T21:01:51Z",
+            "modified": "2025-09-18T21:01:54Z"
+        },
+        {
+            "id": "49d2-c71c-63f58232-969e-fa8c2ce139fc",
+            "name": "TESTDEVDATALIBRARY2025-09-19T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4e00-d124-a9b3b2c2-b83a-8b9336a989b4"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-18T21:00:00Z",
+            "contentTo": "2025-09-19T11:00:00Z",
+            "availableFrom": "2025-09-19T11:01:50Z",
+            "availableTo": "2026-03-19T11:01:50Z",
+            "status": "READY",
+            "created": "2025-09-19T11:01:50Z",
+            "modified": "2025-09-19T11:01:53Z"
+        },
+        {
+            "id": "4696-f569-907bc13f-9040-959b56f02b5c",
+            "name": "TESTDEVDATALIBRARY2025-09-19T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4410-19ba-110ea73c-a9e4-27088aff5dcf"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-19T11:00:00Z",
+            "contentTo": "2025-09-19T13:00:00Z",
+            "availableFrom": "2025-09-19T13:01:17Z",
+            "availableTo": "2026-03-19T13:01:17Z",
+            "status": "READY",
+            "created": "2025-09-19T13:01:17Z",
+            "modified": "2025-09-19T13:01:20Z"
+        },
+        {
+            "id": "41e1-9f4d-f61c4ecf-9a02-4329eb3139b6",
+            "name": "TESTDEVDATALIBRARY2025-09-19T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4e78-848b-74517880-a21b-3b522e698649"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-19T13:00:00Z",
+            "contentTo": "2025-09-19T15:00:00Z",
+            "availableFrom": "2025-09-19T15:01:54Z",
+            "availableTo": "2026-03-19T15:01:53Z",
+            "status": "READY",
+            "created": "2025-09-19T15:01:54Z",
+            "modified": "2025-09-19T15:01:57Z"
+        },
+        {
+            "id": "458c-ecfb-c812296a-b79e-c199f5232935",
+            "name": "TESTDEVDATALIBRARY2025-09-19T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4074-4773-3aeb0495-81cb-addbee81fbef"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-19T15:00:00Z",
+            "contentTo": "2025-09-19T17:00:00Z",
+            "availableFrom": "2025-09-19T17:01:17Z",
+            "availableTo": "2026-03-19T17:01:17Z",
+            "status": "READY",
+            "created": "2025-09-19T17:01:17Z",
+            "modified": "2025-09-19T17:01:20Z"
+        },
+        {
+            "id": "4822-2e9e-f48ae7b7-8a47-c2a6fd2d10e8",
+            "name": "TESTDEVDATALIBRARY2025-09-19T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4e19-e58a-ef2af1d7-895d-cd85031eb6ec"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-19T17:00:00Z",
+            "contentTo": "2025-09-19T19:00:00Z",
+            "availableFrom": "2025-09-19T19:01:45Z",
+            "availableTo": "2026-03-19T19:01:44Z",
+            "status": "READY",
+            "created": "2025-09-19T19:01:45Z",
+            "modified": "2025-09-19T19:01:47Z"
+        },
+        {
+            "id": "4d19-c97f-7b921409-bb33-c168b4682044",
+            "name": "TESTDEVDATALIBRARY2025-09-19T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4d1f-a389-ac5906a5-b3b7-80fb6d44fa06"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-19T19:00:00Z",
+            "contentTo": "2025-09-19T21:00:00Z",
+            "availableFrom": "2025-09-19T21:01:51Z",
+            "availableTo": "2026-03-19T21:01:51Z",
+            "status": "READY",
+            "created": "2025-09-19T21:01:51Z",
+            "modified": "2025-09-19T21:01:54Z"
+        },
+        {
+            "id": "4484-22c7-74b60a50-8586-ed4319970849",
+            "name": "TESTDEVDATALIBRARY2025-09-22T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4ea3-dff0-e9d4beb9-b53a-a029c7a5f104"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-19T21:00:00Z",
+            "contentTo": "2025-09-22T11:00:00Z",
+            "availableFrom": "2025-09-22T11:01:44Z",
+            "availableTo": "2026-03-22T11:01:44Z",
+            "status": "READY",
+            "created": "2025-09-22T11:01:44Z",
+            "modified": "2025-09-22T11:01:47Z"
+        },
+        {
+            "id": "4b1d-467c-08459c5a-8695-2f9cfae2703f",
+            "name": "TESTDEVDATALIBRARY2025-09-22T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4b72-587a-e92052ba-a1dc-aa5f5a30380d"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-22T11:00:00Z",
+            "contentTo": "2025-09-22T13:00:00Z",
+            "availableFrom": "2025-09-22T13:01:14Z",
+            "availableTo": "2026-03-22T13:01:14Z",
+            "status": "READY",
+            "created": "2025-09-22T13:01:14Z",
+            "modified": "2025-09-22T13:01:17Z"
+        },
+        {
+            "id": "4e87-fb5d-32a96b79-a7f7-f3b1b4875ff9",
+            "name": "TESTDEVDATALIBRARY2025-09-22T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "40b4-f1e7-00d6d0b9-bfa4-62d483895dd2"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-22T13:00:00Z",
+            "contentTo": "2025-09-22T15:00:00Z",
+            "availableFrom": "2025-09-22T15:01:53Z",
+            "availableTo": "2026-03-22T15:01:53Z",
+            "status": "READY",
+            "created": "2025-09-22T15:01:53Z",
+            "modified": "2025-09-22T15:01:56Z"
+        },
+        {
+            "id": "43c8-2020-e8b13a5f-822f-8240c6f68aa0",
+            "name": "TESTDEVDATALIBRARY2025-09-22T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4ef8-b161-08f30206-b918-cfc50a5609aa"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-22T15:00:00Z",
+            "contentTo": "2025-09-22T17:00:00Z",
+            "availableFrom": "2025-09-22T17:02:07Z",
+            "availableTo": "2026-03-22T17:02:06Z",
+            "status": "READY",
+            "created": "2025-09-22T17:02:07Z",
+            "modified": "2025-09-22T17:02:10Z"
+        },
+        {
+            "id": "43f9-08ac-a0ca0f9d-9961-b98bffce4d28",
+            "name": "TESTDEVDATALIBRARY2025-09-22T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4933-53a2-d2a5e1ef-9f58-e4ab00a9519b"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-22T17:00:00Z",
+            "contentTo": "2025-09-22T19:00:00Z",
+            "availableFrom": "2025-09-22T19:01:56Z",
+            "availableTo": "2026-03-22T19:01:56Z",
+            "status": "READY",
+            "created": "2025-09-22T19:01:56Z",
+            "modified": "2025-09-22T19:01:59Z"
+        },
+        {
+            "id": "4116-d929-bf511d3d-88e8-da73539fd4d4",
+            "name": "TESTDEVDATALIBRARY2025-09-22T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "49dc-54ba-ee0988a3-a479-00479e0e47db"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-22T19:00:00Z",
+            "contentTo": "2025-09-22T21:00:00Z",
+            "availableFrom": "2025-09-22T21:01:52Z",
+            "availableTo": "2026-03-22T21:01:51Z",
+            "status": "READY",
+            "created": "2025-09-22T21:01:52Z",
+            "modified": "2025-09-22T21:01:54Z"
+        },
+        {
+            "id": "4e3c-9076-077d8d0c-909f-9266581f243e",
+            "name": "TESTDEVDATALIBRARY2025-09-23T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "46db-d111-79c467e4-b905-4b66c0dcce4c"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-22T21:00:00Z",
+            "contentTo": "2025-09-23T11:00:00Z",
+            "availableFrom": "2025-09-23T11:01:25Z",
+            "availableTo": "2026-03-23T11:01:25Z",
+            "status": "READY",
+            "created": "2025-09-23T11:01:25Z",
+            "modified": "2025-09-23T11:01:28Z"
+        },
+        {
+            "id": "41d4-685b-123c1abd-96cc-64700a4c0fe8",
+            "name": "TESTDEVDATALIBRARY2025-09-23T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4248-7afa-3d4dc7a2-ba48-75d71e365a07"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-23T11:00:00Z",
+            "contentTo": "2025-09-23T13:00:00Z",
+            "availableFrom": "2025-09-23T13:01:14Z",
+            "availableTo": "2026-03-23T13:01:14Z",
+            "status": "READY",
+            "created": "2025-09-23T13:01:14Z",
+            "modified": "2025-09-23T13:01:17Z"
+        },
+        {
+            "id": "4103-ef64-cd5e987b-8485-175d3a9dfbf6",
+            "name": "TESTDEVDATALIBRARY2025-09-23T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "40cd-108a-1dcac760-9611-2362c0801f48"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-23T13:00:00Z",
+            "contentTo": "2025-09-23T15:00:00Z",
+            "availableFrom": "2025-09-23T15:01:25Z",
+            "availableTo": "2026-03-23T15:01:24Z",
+            "status": "READY",
+            "created": "2025-09-23T15:01:25Z",
+            "modified": "2025-09-23T15:01:28Z"
+        },
+        {
+            "id": "4448-f55d-8187107a-ada0-62e96b707d65",
+            "name": "TESTDEVDATALIBRARY2025-09-23T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "42fb-f0e3-d72af14f-83dd-6efedf619161"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-23T15:00:00Z",
+            "contentTo": "2025-09-23T17:00:00Z",
+            "availableFrom": "2025-09-23T17:01:42Z",
+            "availableTo": "2026-03-23T17:01:42Z",
+            "status": "READY",
+            "created": "2025-09-23T17:01:42Z",
+            "modified": "2025-09-23T17:01:45Z"
+        },
+        {
+            "id": "4299-1b17-ee2c9d1e-8a5f-c82b649834e9",
+            "name": "TESTDEVDATALIBRARY2025-09-23T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "49e7-145d-399af29f-ba72-5e70142c9f35"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-23T17:00:00Z",
+            "contentTo": "2025-09-23T19:00:00Z",
+            "availableFrom": "2025-09-23T19:01:41Z",
+            "availableTo": "2026-03-23T19:01:41Z",
+            "status": "READY",
+            "created": "2025-09-23T19:01:41Z",
+            "modified": "2025-09-23T19:01:44Z"
+        },
+        {
+            "id": "44e2-31f9-bf3b3978-8d93-9839bbecb5bf",
+            "name": "TESTDEVDATALIBRARY2025-09-23T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4256-6282-3b55b74d-a8b1-4e691fa3e422"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-23T19:00:00Z",
+            "contentTo": "2025-09-23T21:00:00Z",
+            "availableFrom": "2025-09-23T21:01:40Z",
+            "availableTo": "2026-03-23T21:01:40Z",
+            "status": "READY",
+            "created": "2025-09-23T21:01:40Z",
+            "modified": "2025-09-23T21:01:43Z"
+        },
+        {
+            "id": "4efc-eb6b-a5551b2b-9e63-10b8e1b7274d",
+            "name": "TESTDEVDATALIBRARY2025-09-24T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4862-84e5-7b713262-bc74-0ab5472c8be4"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-23T21:00:00Z",
+            "contentTo": "2025-09-24T11:00:00Z",
+            "availableFrom": "2025-09-24T11:01:33Z",
+            "availableTo": "2026-03-24T11:01:33Z",
+            "status": "READY",
+            "created": "2025-09-24T11:01:33Z",
+            "modified": "2025-09-24T11:01:36Z"
+        },
+        {
+            "id": "4ba6-bedf-4917444b-b3f9-695060822e1c",
+            "name": "TESTDEVDATALIBRARY2025-09-24T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4d63-6748-5e35bc11-9526-0fc4813133b0"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-24T11:00:00Z",
+            "contentTo": "2025-09-24T13:00:00Z",
+            "availableFrom": "2025-09-24T13:01:16Z",
+            "availableTo": "2026-03-24T13:01:16Z",
+            "status": "READY",
+            "created": "2025-09-24T13:01:16Z",
+            "modified": "2025-09-24T13:01:19Z"
+        },
+        {
+            "id": "4284-261c-c58b08a0-8438-ca6aecfc2afc",
+            "name": "TESTDEVDATALIBRARY2025-09-24T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "430d-7db0-faa4a253-890e-0bc2ecb25e0e"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-24T13:00:00Z",
+            "contentTo": "2025-09-24T15:00:00Z",
+            "availableFrom": "2025-09-24T15:01:31Z",
+            "availableTo": "2026-03-24T15:01:30Z",
+            "status": "READY",
+            "created": "2025-09-24T15:01:31Z",
+            "modified": "2025-09-24T15:01:33Z"
+        },
+        {
+            "id": "47ab-73de-c1af2533-8d25-2b8352680dee",
+            "name": "TESTDEVDATALIBRARY2025-09-24T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4aee-5c17-ecd22140-b1eb-9bbbbff09265"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-24T15:00:00Z",
+            "contentTo": "2025-09-24T17:00:00Z",
+            "availableFrom": "2025-09-24T17:01:24Z",
+            "availableTo": "2026-03-24T17:01:24Z",
+            "status": "READY",
+            "created": "2025-09-24T17:01:24Z",
+            "modified": "2025-09-24T17:01:27Z"
+        },
+        {
+            "id": "46fd-fafb-e8b593ca-899f-65b4319a446f",
+            "name": "TESTDEVDATALIBRARY2025-09-24T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4fc0-a5d1-c067cd13-8727-ae431375ef0f"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-24T17:00:00Z",
+            "contentTo": "2025-09-24T19:00:00Z",
+            "availableFrom": "2025-09-24T19:01:40Z",
+            "availableTo": "2026-03-24T19:01:40Z",
+            "status": "READY",
+            "created": "2025-09-24T19:01:40Z",
+            "modified": "2025-09-24T19:01:43Z"
+        },
+        {
+            "id": "4a9f-78d4-00c36b9b-abcf-87630f936428",
+            "name": "TESTDEVDATALIBRARY2025-09-24T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "45bd-0de3-59a704f3-bd17-d7bb92645b2d"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-24T19:00:00Z",
+            "contentTo": "2025-09-24T21:00:00Z",
+            "availableFrom": "2025-09-24T21:01:40Z",
+            "availableTo": "2026-03-24T21:01:40Z",
+            "status": "READY",
+            "created": "2025-09-24T21:01:40Z",
+            "modified": "2025-09-24T21:01:43Z"
+        },
+        {
+            "id": "4c85-e2a1-7dc5fc54-9ccc-300c21953f4c",
+            "name": "TESTDEVDATALIBRARY2025-09-25T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4867-80f8-63cea552-948c-5258f7337adc"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-24T21:00:00Z",
+            "contentTo": "2025-09-25T11:00:00Z",
+            "availableFrom": "2025-09-25T11:01:54Z",
+            "availableTo": "2026-03-25T11:01:54Z",
+            "status": "READY",
+            "created": "2025-09-25T11:01:54Z",
+            "modified": "2025-09-25T11:01:57Z"
+        },
+        {
+            "id": "409c-7d6c-b54f43ce-ba2f-872423d040d7",
+            "name": "TESTDEVDATALIBRARY2025-09-25T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "46dd-8f92-ed8a8a54-9e73-cc97b799e42f"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-25T11:00:00Z",
+            "contentTo": "2025-09-25T13:00:00Z",
+            "availableFrom": "2025-09-25T13:01:04Z",
+            "availableTo": "2026-03-25T13:01:04Z",
+            "status": "READY",
+            "created": "2025-09-25T13:01:04Z",
+            "modified": "2025-09-25T13:01:07Z"
+        },
+        {
+            "id": "450b-23a7-ad4ce56e-86b0-8a3451fb8ebc",
+            "name": "TESTDEVDATALIBRARY2025-09-25T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4732-43e5-70d4cdec-9c70-0f1fa6fae772"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-25T13:00:00Z",
+            "contentTo": "2025-09-25T15:00:00Z",
+            "availableFrom": "2025-09-25T15:01:11Z",
+            "availableTo": "2026-03-25T15:01:11Z",
+            "status": "READY",
+            "created": "2025-09-25T15:01:12Z",
+            "modified": "2025-09-25T15:01:14Z"
+        },
+        {
+            "id": "4031-327b-f4bb086d-b9f5-176eebd468d2",
+            "name": "TESTDEVDATALIBRARY2025-09-25T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "41ec-ee03-a96e149c-a5e6-b2214f4efcea"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-25T15:00:00Z",
+            "contentTo": "2025-09-25T17:00:00Z",
+            "availableFrom": "2025-09-25T17:01:46Z",
+            "availableTo": "2026-03-25T17:01:46Z",
+            "status": "READY",
+            "created": "2025-09-25T17:01:46Z",
+            "modified": "2025-09-25T17:01:49Z"
+        },
+        {
+            "id": "47e4-eb8b-a8722540-894c-7c58beb2ec35",
+            "name": "TESTDEVDATALIBRARY2025-09-25T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4025-ccf6-5b5928b5-9a88-b3fe537349f5"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-25T17:00:00Z",
+            "contentTo": "2025-09-25T19:00:00Z",
+            "availableFrom": "2025-09-25T19:01:37Z",
+            "availableTo": "2026-03-25T19:01:37Z",
+            "status": "READY",
+            "created": "2025-09-25T19:01:37Z",
+            "modified": "2025-09-25T19:01:40Z"
+        },
+        {
+            "id": "4403-45ba-6a080d8c-979c-926d59d5fb7a",
+            "name": "TESTDEVDATALIBRARY2025-09-25T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4b54-812b-5e5fb12f-a3a1-e53e253a8e3a"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-25T19:00:00Z",
+            "contentTo": "2025-09-25T21:00:00Z",
+            "availableFrom": "2025-09-25T21:01:42Z",
+            "availableTo": "2026-03-25T21:01:41Z",
+            "status": "READY",
+            "created": "2025-09-25T21:01:42Z",
+            "modified": "2025-09-25T21:01:44Z"
+        },
+        {
+            "id": "4a7c-3b04-e29408c6-84a4-860716d8b8fa",
+            "name": "TESTDEVDATALIBRARY2025-09-26T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "48df-4de6-01b6d385-8671-cef3ce06d2e9"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-25T21:00:00Z",
+            "contentTo": "2025-09-26T11:00:00Z",
+            "availableFrom": "2025-09-26T11:02:17Z",
+            "availableTo": "2026-03-26T11:02:17Z",
+            "status": "READY",
+            "created": "2025-09-26T11:02:17Z",
+            "modified": "2025-09-26T11:02:20Z"
+        },
+        {
+            "id": "4b72-7849-c13a639a-b244-b718c21bcedc",
+            "name": "TESTDEVDATALIBRARY2025-09-26T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4590-2bd4-858cf2e6-bfae-1499cdef441c"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-26T11:00:00Z",
+            "contentTo": "2025-09-26T13:00:00Z",
+            "availableFrom": "2025-09-26T13:01:20Z",
+            "availableTo": "2026-03-26T13:01:20Z",
+            "status": "READY",
+            "created": "2025-09-26T13:01:20Z",
+            "modified": "2025-09-26T13:01:23Z"
+        },
+        {
+            "id": "440e-e3e7-f3540d49-8bf4-6f6841116285",
+            "name": "TESTDEVDATALIBRARY2025-09-26T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "49ef-cdc8-2810d049-ad2d-769b8f583547"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-26T13:00:00Z",
+            "contentTo": "2025-09-26T15:00:00Z",
+            "availableFrom": "2025-09-26T15:01:12Z",
+            "availableTo": "2026-03-26T15:01:12Z",
+            "status": "READY",
+            "created": "2025-09-26T15:01:12Z",
+            "modified": "2025-09-26T15:01:15Z"
+        },
+        {
+            "id": "4db5-8a93-a9c1ade0-b6f4-bf3ca30ea4c6",
+            "name": "TESTDEVDATALIBRARY2025-09-26T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4c40-7533-1da2e6a2-b40b-277dfddc2a24"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-26T15:00:00Z",
+            "contentTo": "2025-09-26T17:00:00Z",
+            "availableFrom": "2025-09-26T17:01:37Z",
+            "availableTo": "2026-03-26T17:01:37Z",
+            "status": "READY",
+            "created": "2025-09-26T17:01:37Z",
+            "modified": "2025-09-26T17:01:40Z"
+        },
+        {
+            "id": "46e3-66d3-dd011eb7-80bc-43a35f0fbce0",
+            "name": "TESTDEVDATALIBRARY2025-09-26T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4f06-4be3-d3162f28-80a9-5e865c8b5b48"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-26T17:00:00Z",
+            "contentTo": "2025-09-26T19:00:00Z",
+            "availableFrom": "2025-09-26T19:02:00Z",
+            "availableTo": "2026-03-26T19:02:00Z",
+            "status": "READY",
+            "created": "2025-09-26T19:02:00Z",
+            "modified": "2025-09-26T19:02:03Z"
+        },
+        {
+            "id": "4fe1-81b7-f3b4c137-ab54-83b800cc1333",
+            "name": "TESTDEVDATALIBRARY2025-09-26T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4c6e-2099-4b4ff6bd-88ae-ed98e2e1b64d"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-26T19:00:00Z",
+            "contentTo": "2025-09-26T21:00:00Z",
+            "availableFrom": "2025-09-26T21:01:51Z",
+            "availableTo": "2026-03-26T21:01:51Z",
+            "status": "READY",
+            "created": "2025-09-26T21:01:51Z",
+            "modified": "2025-09-26T21:01:54Z"
+        },
+        {
+            "id": "45e9-7de3-6e00eee8-bd13-763264e1e8d0",
+            "name": "TESTDEVDATALIBRARY2025-09-29T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "49e5-ae94-97462f19-adf2-07badae1ff45"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-26T21:00:00Z",
+            "contentTo": "2025-09-29T11:00:00Z",
+            "availableFrom": "2025-09-29T11:01:41Z",
+            "availableTo": "2026-03-29T11:01:41Z",
+            "status": "READY",
+            "created": "2025-09-29T11:01:41Z",
+            "modified": "2025-09-29T11:01:44Z"
+        },
+        {
+            "id": "4c75-63a2-c724a9e4-a1e7-9bb40c0a6d8d",
+            "name": "TESTDEVDATALIBRARY2025-09-29T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "449e-263b-1bf59f54-b4b5-328e4a1813d1"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-29T11:00:00Z",
+            "contentTo": "2025-09-29T13:00:00Z",
+            "availableFrom": "2025-09-29T13:01:54Z",
+            "availableTo": "2026-03-29T13:01:54Z",
+            "status": "READY",
+            "created": "2025-09-29T13:01:54Z",
+            "modified": "2025-09-29T13:01:57Z"
+        },
+        {
+            "id": "45d4-c484-6aac8d8a-8065-0f94ea2a8795",
+            "name": "TESTDEVDATALIBRARY2025-09-29T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4a09-6eaf-3af38d4a-8aa0-2ef029dc47cf"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-29T13:00:00Z",
+            "contentTo": "2025-09-29T15:00:00Z",
+            "availableFrom": "2025-09-29T15:01:16Z",
+            "availableTo": "2026-03-29T15:01:15Z",
+            "status": "READY",
+            "created": "2025-09-29T15:01:16Z",
+            "modified": "2025-09-29T15:01:18Z"
+        },
+        {
+            "id": "483e-fdd9-bc6c8785-a145-08810d54449b",
+            "name": "TESTDEVDATALIBRARY2025-09-29T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4e99-1069-6050381c-997f-a9f6074373f7"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-29T15:00:00Z",
+            "contentTo": "2025-09-29T17:00:00Z",
+            "availableFrom": "2025-09-29T17:01:59Z",
+            "availableTo": "2026-03-29T17:01:58Z",
+            "status": "READY",
+            "created": "2025-09-29T17:01:59Z",
+            "modified": "2025-09-29T17:02:02Z"
+        },
+        {
+            "id": "4197-8909-85a1c8b3-ad6b-d4aa3f270fb3",
+            "name": "TESTDEVDATALIBRARY2025-09-29T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4368-32c0-6a7a88ef-b830-921ee8d7ea3f"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-29T17:00:00Z",
+            "contentTo": "2025-09-29T19:00:00Z",
+            "availableFrom": "2025-09-29T19:01:40Z",
+            "availableTo": "2026-03-29T19:01:40Z",
+            "status": "READY",
+            "created": "2025-09-29T19:01:40Z",
+            "modified": "2025-09-29T19:01:43Z"
+        },
+        {
+            "id": "4d93-e1fe-e77fd1d7-be1f-011a2654d618",
+            "name": "TESTDEVDATALIBRARY2025-09-29T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4662-a05f-03cc3fc1-8987-c829eaed6e14"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-29T19:00:00Z",
+            "contentTo": "2025-09-29T21:00:00Z",
+            "availableFrom": "2025-09-29T21:02:03Z",
+            "availableTo": "2026-03-29T21:02:03Z",
+            "status": "READY",
+            "created": "2025-09-29T21:02:03Z",
+            "modified": "2025-09-29T21:02:06Z"
+        },
+        {
+            "id": "4afe-15a7-2f339b22-8c5b-c7c3426efd55",
+            "name": "TESTDEVDATALIBRARY2025-09-30T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "471c-46db-f1444e6d-9576-dd8229bb984b"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-29T21:00:00Z",
+            "contentTo": "2025-09-30T11:00:00Z",
+            "availableFrom": "2025-09-30T11:01:51Z",
+            "availableTo": "2026-03-30T11:01:50Z",
+            "status": "READY",
+            "created": "2025-09-30T11:01:51Z",
+            "modified": "2025-09-30T11:01:53Z"
+        },
+        {
+            "id": "4dfb-32bd-ae0d4350-93be-4e7c06bc6727",
+            "name": "TESTDEVDATALIBRARY2025-09-30T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "44d7-2da3-86c78d14-a76d-1ae915206743"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-30T11:00:00Z",
+            "contentTo": "2025-09-30T13:00:00Z",
+            "availableFrom": "2025-09-30T13:01:13Z",
+            "availableTo": "2026-03-30T13:01:13Z",
+            "status": "READY",
+            "created": "2025-09-30T13:01:13Z",
+            "modified": "2025-09-30T13:01:16Z"
+        },
+        {
+            "id": "40c3-e927-f78ea02e-b4f2-af5f41f402ad",
+            "name": "TESTDEVDATALIBRARY2025-09-30T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4411-92c2-1ea613de-a6c8-b3ae5c89e09b"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-30T13:00:00Z",
+            "contentTo": "2025-09-30T15:00:00Z",
+            "availableFrom": "2025-09-30T15:01:59Z",
+            "availableTo": "2026-03-30T15:01:59Z",
+            "status": "READY",
+            "created": "2025-09-30T15:01:59Z",
+            "modified": "2025-09-30T15:02:02Z"
+        },
+        {
+            "id": "4780-9e1a-7be9a252-a213-30a26bac9feb",
+            "name": "TESTDEVDATALIBRARY2025-09-30T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4771-d7ad-5e6bf645-b629-e108faa5d1a1"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-30T15:00:00Z",
+            "contentTo": "2025-09-30T17:00:00Z",
+            "availableFrom": "2025-09-30T17:01:18Z",
+            "availableTo": "2026-03-30T17:01:18Z",
+            "status": "READY",
+            "created": "2025-09-30T17:01:18Z",
+            "modified": "2025-09-30T17:01:21Z"
+        },
+        {
+            "id": "4be5-91e3-07752725-b2a6-868ac1fdc83b",
+            "name": "TESTDEVDATALIBRARY2025-09-30T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "48b1-4120-7c9ff50e-9d06-a30a361ed0c4"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-30T17:00:00Z",
+            "contentTo": "2025-09-30T19:00:00Z",
+            "availableFrom": "2025-09-30T19:01:37Z",
+            "availableTo": "2026-03-30T19:01:37Z",
+            "status": "READY",
+            "created": "2025-09-30T19:01:37Z",
+            "modified": "2025-09-30T19:01:40Z"
+        },
+        {
+            "id": "44ba-f7ec-301f48a8-b29d-14baf3e7c1a2",
+            "name": "TESTDEVDATALIBRARY2025-09-30T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4362-b7cb-82eb348f-91ab-2397d63dba27"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-30T19:00:00Z",
+            "contentTo": "2025-09-30T21:00:00Z",
+            "availableFrom": "2025-09-30T21:01:47Z",
+            "availableTo": "2026-03-30T21:01:47Z",
+            "status": "READY",
+            "created": "2025-09-30T21:01:47Z",
+            "modified": "2025-09-30T21:01:50Z"
+        },
+        {
+            "id": "4af2-2e0e-5e98bb47-87dd-9e64f38edf96",
+            "name": "TESTDEVDATALIBRARY2025-10-01T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "46ca-f606-f9e063d9-9d2e-6674064ef2de"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-09-30T21:00:00Z",
+            "contentTo": "2025-10-01T11:00:00Z",
+            "availableFrom": "2025-10-01T11:02:05Z",
+            "availableTo": "2026-04-01T11:02:05Z",
+            "status": "READY",
+            "created": "2025-10-01T11:02:05Z",
+            "modified": "2025-10-01T11:02:08Z"
+        },
+        {
+            "id": "49f5-4104-fbf33563-934f-544c8e4a84ef",
+            "name": "TESTDEVDATALIBRARY2025-10-01T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4a70-5196-953a8238-9a8c-9e028e422164"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-01T11:00:00Z",
+            "contentTo": "2025-10-01T13:00:00Z",
+            "availableFrom": "2025-10-01T13:01:59Z",
+            "availableTo": "2026-04-01T13:01:59Z",
+            "status": "READY",
+            "created": "2025-10-01T13:01:59Z",
+            "modified": "2025-10-01T13:02:01Z"
+        },
+        {
+            "id": "40ef-5105-a788a333-bbc5-851d7f9a0ed7",
+            "name": "TESTDEVDATALIBRARY2025-10-01T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4931-ef06-1ec0c33a-8b70-7af168294704"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-01T13:00:00Z",
+            "contentTo": "2025-10-01T15:00:00Z",
+            "availableFrom": "2025-10-01T15:01:21Z",
+            "availableTo": "2026-04-01T15:01:20Z",
+            "status": "READY",
+            "created": "2025-10-01T15:01:21Z",
+            "modified": "2025-10-01T15:01:24Z"
+        },
+        {
+            "id": "44e7-e6e7-5146717f-a95c-71a4bda8cf14",
+            "name": "TESTDEVDATALIBRARY2025-10-01T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4cbd-5ff1-f7dfce9f-a7e5-83d6e236c243"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-01T15:00:00Z",
+            "contentTo": "2025-10-01T17:00:00Z",
+            "availableFrom": "2025-10-01T17:01:37Z",
+            "availableTo": "2026-04-01T17:01:36Z",
+            "status": "READY",
+            "created": "2025-10-01T17:01:37Z",
+            "modified": "2025-10-01T17:01:39Z"
+        },
+        {
+            "id": "40bd-147e-0e53aa74-9b70-a962d3a3bd98",
+            "name": "TESTDEVDATALIBRARY2025-10-01T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4eb4-c1d9-4b21988b-a472-aabfcb437429"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-01T17:00:00Z",
+            "contentTo": "2025-10-01T19:00:00Z",
+            "availableFrom": "2025-10-01T19:01:31Z",
+            "availableTo": "2026-04-01T19:01:31Z",
+            "status": "READY",
+            "created": "2025-10-01T19:01:31Z",
+            "modified": "2025-10-01T19:01:34Z"
+        },
+        {
+            "id": "41ad-1af7-e6d989bb-b12e-80b0fcd60230",
+            "name": "TESTDEVDATALIBRARY2025-10-01T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4b3e-fd01-8a900aae-832f-30082d9553c5"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-01T19:00:00Z",
+            "contentTo": "2025-10-01T21:00:00Z",
+            "availableFrom": "2025-10-01T21:01:35Z",
+            "availableTo": "2026-04-01T21:01:35Z",
+            "status": "READY",
+            "created": "2025-10-01T21:01:35Z",
+            "modified": "2025-10-01T21:01:38Z"
+        },
+        {
+            "id": "4b1b-fdb6-deeddebb-ad37-4cef20bcdc77",
+            "name": "TESTDEVDATALIBRARY2025-10-02T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "44c0-eb21-7669aadd-b72d-d243dd7c8a35"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-01T21:00:00Z",
+            "contentTo": "2025-10-02T11:00:00Z",
+            "availableFrom": "2025-10-02T11:01:46Z",
+            "availableTo": "2026-04-02T11:01:46Z",
+            "status": "READY",
+            "created": "2025-10-02T11:01:46Z",
+            "modified": "2025-10-02T11:01:49Z"
+        },
+        {
+            "id": "4dcc-1e14-10d68ee3-aadf-0685a052c718",
+            "name": "TESTDEVDATALIBRARY2025-10-02T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "41b2-c35b-5c504750-b90e-d99d571b5700"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-02T11:00:00Z",
+            "contentTo": "2025-10-02T13:00:00Z",
+            "availableFrom": "2025-10-02T13:01:20Z",
+            "availableTo": "2026-04-02T13:01:20Z",
+            "status": "READY",
+            "created": "2025-10-02T13:01:20Z",
+            "modified": "2025-10-02T13:01:23Z"
+        },
+        {
+            "id": "493c-6e1d-b0e86c53-b6bd-4ac0a11e0ce9",
+            "name": "TESTDEVDATALIBRARY2025-10-02T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "435e-ce5b-de4a556b-a86b-47d3da48dd33"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-02T13:00:00Z",
+            "contentTo": "2025-10-02T15:00:00Z",
+            "availableFrom": "2025-10-02T15:02:01Z",
+            "availableTo": "2026-04-02T15:02:01Z",
+            "status": "READY",
+            "created": "2025-10-02T15:02:01Z",
+            "modified": "2025-10-02T15:02:04Z"
+        },
+        {
+            "id": "40bf-6c1a-24c4728a-8736-381d93cbbb4e",
+            "name": "TESTDEVDATALIBRARY2025-10-02T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4b8a-b24f-e3c835c5-9df5-a2ebf7e41059"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-02T15:00:00Z",
+            "contentTo": "2025-10-02T17:00:00Z",
+            "availableFrom": "2025-10-02T17:01:49Z",
+            "availableTo": "2026-04-02T17:01:49Z",
+            "status": "READY",
+            "created": "2025-10-02T17:01:49Z",
+            "modified": "2025-10-02T17:01:52Z"
+        },
+        {
+            "id": "4683-ad60-dcf33e5c-ac55-74dbaf0e3cfb",
+            "name": "TESTDEVDATALIBRARY2025-10-02T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4761-29fe-128807cd-9704-490f319b7138"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-02T17:00:00Z",
+            "contentTo": "2025-10-02T19:00:00Z",
+            "availableFrom": "2025-10-02T19:02:01Z",
+            "availableTo": "2026-04-02T19:02:01Z",
+            "status": "READY",
+            "created": "2025-10-02T19:02:01Z",
+            "modified": "2025-10-02T19:02:04Z"
+        },
+        {
+            "id": "4ec1-4775-caa6cf29-bb4d-d5ab82f49138",
+            "name": "TESTDEVDATALIBRARY2025-10-02T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4eb0-be21-4e5aa4c6-9ca3-fbc90bcc8b4c"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-02T19:00:00Z",
+            "contentTo": "2025-10-02T21:00:00Z",
+            "availableFrom": "2025-10-02T21:01:45Z",
+            "availableTo": "2026-04-02T21:01:45Z",
+            "status": "READY",
+            "created": "2025-10-02T21:01:45Z",
+            "modified": "2025-10-02T21:01:48Z"
+        },
+        {
+            "id": "467f-8060-c7182e0e-9e2a-4a015814654e",
+            "name": "TESTDEVDATALIBRARY2025-10-03T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4baa-be78-4a0b77a2-8aab-fe58aa913414"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-02T21:00:00Z",
+            "contentTo": "2025-10-03T11:00:00Z",
+            "availableFrom": "2025-10-03T11:01:43Z",
+            "availableTo": "2026-04-03T11:01:43Z",
+            "status": "READY",
+            "created": "2025-10-03T11:01:43Z",
+            "modified": "2025-10-03T11:01:46Z"
+        },
+        {
+            "id": "4d05-f2c6-5763f3d0-b8cc-eaf8f0e1bc3b",
+            "name": "TESTDEVDATALIBRARY2025-10-03T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4f73-521d-819db55e-813b-d39ac9096083"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-03T11:00:00Z",
+            "contentTo": "2025-10-03T13:00:00Z",
+            "availableFrom": "2025-10-03T13:01:19Z",
+            "availableTo": "2026-04-03T13:01:19Z",
+            "status": "READY",
+            "created": "2025-10-03T13:01:20Z",
+            "modified": "2025-10-03T13:01:22Z"
+        },
+        {
+            "id": "434e-d1b5-de46463a-a644-e985ae48d612",
+            "name": "TESTDEVDATALIBRARY2025-10-03T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4b32-afcf-b9819d59-b634-b79bd2281356"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-03T13:00:00Z",
+            "contentTo": "2025-10-03T15:00:00Z",
+            "availableFrom": "2025-10-03T15:01:32Z",
+            "availableTo": "2026-04-03T15:01:31Z",
+            "status": "READY",
+            "created": "2025-10-03T15:01:32Z",
+            "modified": "2025-10-03T15:01:35Z"
+        },
+        {
+            "id": "449d-4724-fde2b664-b589-5e92299a1c2a",
+            "name": "TESTDEVDATALIBRARY2025-10-03T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4422-74a1-48cc9a2e-9073-42723a0aab5f"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-03T15:00:00Z",
+            "contentTo": "2025-10-03T17:00:00Z",
+            "availableFrom": "2025-10-03T17:01:27Z",
+            "availableTo": "2026-04-03T17:01:27Z",
+            "status": "READY",
+            "created": "2025-10-03T17:01:27Z",
+            "modified": "2025-10-03T17:01:30Z"
+        },
+        {
+            "id": "4ff4-dfe2-da39bb3f-9bf9-3a6ffc0a1cc9",
+            "name": "TESTDEVDATALIBRARY2025-10-03T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4126-e867-9d989ec5-893e-ede514bb7a59"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-03T17:00:00Z",
+            "contentTo": "2025-10-03T19:00:00Z",
+            "availableFrom": "2025-10-03T19:01:56Z",
+            "availableTo": "2026-04-03T19:01:55Z",
+            "status": "READY",
+            "created": "2025-10-03T19:01:56Z",
+            "modified": "2025-10-03T19:01:58Z"
+        },
+        {
+            "id": "44fb-2d20-d6dac20e-8193-d4ce739f93af",
+            "name": "TESTDEVDATALIBRARY2025-10-03T17:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "45fc-e7be-b7770fcb-81ea-1125356b9232"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-03T19:00:00Z",
+            "contentTo": "2025-10-03T21:00:00Z",
+            "availableFrom": "2025-10-03T21:01:47Z",
+            "availableTo": "2026-04-03T21:01:46Z",
+            "status": "READY",
+            "created": "2025-10-03T21:01:47Z",
+            "modified": "2025-10-03T21:01:50Z"
+        },
+        {
+            "id": "4a9a-8ae8-533afc09-9943-04c32652ba25",
+            "name": "TESTDEVDATALIBRARY2025-10-06T07:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4136-b737-14ec6f8b-9b6d-11c611245aee"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-03T21:00:00Z",
+            "contentTo": "2025-10-06T11:00:00Z",
+            "availableFrom": "2025-10-06T11:01:56Z",
+            "availableTo": "2026-04-06T11:01:55Z",
+            "status": "READY",
+            "created": "2025-10-06T11:01:56Z",
+            "modified": "2025-10-06T11:01:59Z"
+        },
+        {
+            "id": "484c-dcf5-e5a785a1-b20a-6870956b33ce",
+            "name": "TESTDEVDATALIBRARY2025-10-06T09:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4cab-7467-61bd7fdf-bfd9-11ec3c2727ee"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-06T11:00:00Z",
+            "contentTo": "2025-10-06T13:00:00Z",
+            "availableFrom": "2025-10-06T13:01:21Z",
+            "availableTo": "2026-04-06T13:01:21Z",
+            "status": "READY",
+            "created": "2025-10-06T13:01:21Z",
+            "modified": "2025-10-06T13:01:24Z"
+        },
+        {
+            "id": "4186-3720-e0bfe7f4-8120-a2a6bdf51087",
+            "name": "TESTDEVDATALIBRARY2025-10-06T11:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4640-b4f8-7a5b2718-9020-2458f79361d2"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-06T13:00:00Z",
+            "contentTo": "2025-10-06T15:00:00Z",
+            "availableFrom": "2025-10-06T15:01:12Z",
+            "availableTo": "2026-04-06T15:01:12Z",
+            "status": "READY",
+            "created": "2025-10-06T15:01:12Z",
+            "modified": "2025-10-06T15:01:15Z"
+        },
+        {
+            "id": "4aff-9d33-262a7a5e-bec5-f3dec9dae205",
+            "name": "TESTDEVDATALIBRARY2025-10-06T13:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "40da-2449-466481dc-a222-7aa1d27b8b94"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-06T15:00:00Z",
+            "contentTo": "2025-10-06T17:00:00Z",
+            "availableFrom": "2025-10-06T17:01:30Z",
+            "availableTo": "2026-04-06T17:01:30Z",
+            "status": "READY",
+            "created": "2025-10-06T17:01:30Z",
+            "modified": "2025-10-06T17:01:33Z"
+        },
+        {
+            "id": "44f7-5e3c-ae010f88-b829-e56f8a36af92",
+            "name": "TESTDEVDATALIBRARY2025-10-06T15:00:00.000-04:00",
+            "bucketName": "bulk-custom",
+            "packageId": "41c7-5071-e124b4b7-a663-0c40a5c74a6d",
+            "attributes": [],
+            "files": [
+                "4491-df04-f68e4dfa-9e12-b6b9293deb46"
+            ],
+            "numFiles": 1,
+            "contentFrom": "2025-10-06T17:00:00Z",
+            "contentTo": "2025-10-06T19:00:00Z",
+            "availableFrom": "2025-10-06T19:01:44Z",
+            "availableTo": "2026-04-06T19:01:43Z",
+            "status": "READY",
+            "created": "2025-10-06T19:01:44Z",
+            "modified": "2025-10-06T19:01:46Z"
+        }
+    ],
+    "@nextLink": "/file-store/v1/file-sets?bucket=bulk-Custom&modifiedSince=2025-09-12T12:00:00Z&packageId=41c7-5071-e124b4b7-a663-0c40a5c74a6d&pageSize=100&skipToken=bW9kaWZpZWREYXRlPTIwMjUtMTAtMDYgMTk6MDE6NDZ8ZmlsZXNldElkPTQ0ZjctNWUzYy1hZTAxMGY4OC1iODI5LWU1NmY4YTM2YWY5Mg"
+}

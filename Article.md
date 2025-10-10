@@ -92,4 +92,42 @@ My next point is an overview of the workflow. An application's workflow can be s
 
 That covers an application workflow summary.
 
-[tbd].
+## Postman Workflow
+
+### Import the Postman Collection and Environment 
+
+Let’s start with how to set up your Postman application. There are 2 files that you need for the workflow:
+
+- **TM3 CFS API.postman_collection.json**: This collection contain all HTTP requests with the RDP CFS file API. The requests are in ordered from Step 1 to Step 6.
+- **TM3 CFS Environment.postman_environment.json**: This environment contains all parameters consumers need for requesting data with the requests in RDP CFS API Collection (including the credential).
+
+On the Postman application, click on the menu button --> File -> **Import...** option.
+
+![alt text](images/postman_cfs_1.png "Postman import files")
+
+Then the popup window for uploading the files will be appeared. 
+
+![alt text](images/postman_cfs_2.png "Postman import files")
+
+Please upload both **TM3 CFS API.postman_collection.json** and **TM3 CFS Environment.postman_environment.json** files.
+
+![alt text](images/postman_cfs_3.png "Postman upload collection and environment")
+
+Once the import process is successful, you will see the **TM3 CFS API** collection on your Postman Collections tab.
+
+![alt text](images/postman_cfs_4.png "Postman import success")
+
+### Set Your Credential and Package ID
+
+Now let me move on to the next step, setting your RDP credential and package ID to the Environment.
+
+On the Postman Environments tab, click on the **TM3 CFS Environment**. Then input the following information.
+
+- USERNAME: Your RDP username (email) or Machine-ID
+- PASSWORD: Your RDP password
+- APP_KEY: Your API App Key. Please refer to this [How to get App Key](https://community.developers.refinitiv.com/discussion/133019/how-to-get-app-key?tab=accepted#latest) post for more detail.
+- PACAKGE_ID: Your bulk file Package ID. Please contact your LSEG representative or Account Manager to get it.
+
+![alt text](images/postman_cfs_5.png "Input your detail")
+
+[tbd]

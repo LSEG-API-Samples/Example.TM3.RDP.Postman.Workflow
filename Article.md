@@ -329,7 +329,7 @@ An application must use the entire URL **exactly as it is** to download a bulk f
 **Note**: 
 - If you cannot download the file, please wait for a while and then retry download the file from the URL. Please do not flush the download requests. 
 
-To download an actual bulk file, click on the  **Step 4: Download a file** request and then click on the **Send* button.
+To download an actual bulk file, click on the  **Step 4: Download a file** request and then click on the **Send** button.
 
 ![alt text](images/postman_cfs_11.png "Step 4: Downloading the file")
 
@@ -378,7 +378,7 @@ To revoke the token, click on the **Step 6: Revoke Access Token** request. On th
 
 ![alt text](images/postman_cfs_13.png "Step 6: Revoke Token to ending the session - Auth Setting")
 
-Then click on the **Send** button to send a request. Please note that the revoke endpoint did not send any data response to an application. It just send empty message with [HTTP status 200](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/200) to an application.
+Then click on the **Send** button to send a request. Please note that the revoke endpoint did not send any data response to an application. It just sends an empty message with [HTTP status 200](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/200) to an application.
 
 ![alt text](images/postman_cfs_14.png "Step 6: Revoke Token to ending the session - Revoke success")
 

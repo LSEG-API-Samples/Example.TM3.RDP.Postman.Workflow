@@ -19,7 +19,7 @@ This article is a simplify version of my previous article, [A Step-By-Step Workf
 
 The actual Bulk files are hosted on the Cloud (currently supports only [Amazon S3](https://aws.amazon.com/s3)). 
 
-Please note that this Postman collection is intended for demonstration purposes only and is **not optimized for production use**.
+Please note that this Postman collection is intended for demonstration purposes only. It is **not optimized for production use** and **does not support Insomnia application**.
 
 ## Introduction to Postman
 
@@ -413,6 +413,10 @@ Please find more detail about the code snippet generating feature on the [Postma
 **Answer**: The error message means your *access token* is already expired and cannot be used in data request calls anymore. 
 
 If the RDP got a request message with expired access token, it returns this message with [HTTP Status 401](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/401) to an application. An application needs to refresh access token (step 5) or re-request access token (step 1) to get a new valid access token.
+
+**Question:** I want to use Insomnia application for testing.
+
+**Answer**: Unfortunately, this Postman collection supports the Postman application only.
 
 Please see the list of others common issues and their answers on [CFS Bulk File/TM3 Q&A](https://community.developers.refinitiv.com/categories/cfs-bulk-file-tm3) forum.
 

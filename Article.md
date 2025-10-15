@@ -96,7 +96,7 @@ That covers an application workflow summary.
 
 ### Import the Postman Collection and Environment 
 
-Let’s start with how to set up your Postman application. There are 2 files that you need for the workflow:
+Let’s start with how to set up your Postman application. You can download the Postman collection and environment files from [GitHub](https://github.com/LSEG-API-Samples/Example.TM3.RDP.Postman.Workflow) repository. There are 2 files that you need for the workflow:
 
 - **TM3 CFS API.postman_collection.json**: This collection contain all HTTP requests with the RDP CFS file API. The requests are in ordered from Step 1 to Step 6.
 - **TM3 CFS Environment.postman_environment.json**: This environment contains all parameters consumers need for requesting data with the requests in RDP CFS API Collection (including the credential).
@@ -156,6 +156,10 @@ Once the authentication success, the function gets the RDP Auth service response
 The response message including the token information will be displayed on the screen.
 
 ![alt text](images/postman_cfs_6.png "Step 1: Get Access Token using Password Grant")
+
+This Postman collection automatic gets and keeps these information using the *Scripts* feature as follows.
+
+![alt text](images/postman_cfs_6b.png "Step 1: Scripts to get Token")
 
 Next, after the application received the Access Token (and authorization token) from RDP Auth Service, all subsequent REST API calls will use this token to get the data. Please find more detail regarding RDP APIs workflow in the following resources:
 
@@ -266,6 +270,10 @@ The File Set is in the **files** property of each file entry above.
 }
 ```
 
+This Postman collection automatic get the first entry's File Set data (saved to *File_ID* variable) using the *Scripts* feature. You can change it as your wish.
+
+![alt text](images/postman_cfs_7b.png "Step 2: Scripts to get File Set Information")
+
 ### Step 2.5: (Optional) Listing the FileSets using the Bucket Name and Package ID - Next Page
 
 When you query the file-sets endpoint, the response may contain more than 100 entries. However, each response can only return up to 100 entries at a time.
@@ -280,4 +288,165 @@ You can get this **@nextLink** value from the **/file-store/v1/file-sets?bucket=
 
 **Important Note**: an application still need to send an access token in the request message header.
 
-[tbd]
+That is all I have to say about how to getting the File Set information.
+
+### Step 3: Get the actual file URL on the Cloud
+
+Now let me turn to getting the actual file URL on the Cloud (currently supports only Amazon AWS S3 service) with the RDP **/file-store/v1/files/{file ID}/stream** endpoint.
+
+Click on the  **Step 3: Get the file URL on the Cloud** request. Please be noticed that the environment **TM3 CFS Environment** must be remain selected. Then, click on the **Send* button.
+
+![alt text](images/postman_cfs_10.png "Step 3: Get the actual file URL on the Cloud")
+
+The response message is in JSON message format like an example below.
+
+```json
+{
+    "url": "https://a206464-bulk-custom.s3.amazonaws.com/GE-11328/2025/09/16/TESTDEVDATALIBRARY2025-09-16T13%3A00%3A00.000-04%3A00?x-request-Id=4ed40ee9-ec73-4ee9-a149-f5c19c6aea71&x-package-id=41c7-5071-e124b4b7-a663-0c40a5c74a6d&x-client-app-id=bxxxx"
+}
+```
+
+An actual URL of a bulk file is in the **url** field. You can use this URL to download the file directly from the Cloud (currently supports AWS S3). This Postman collection automatic get **url** field using the *Scripts* feature.
+
+![alt text](images/postman_cfs_10b.png "Step 3: get the url via Postman script")
+
+## Step 4: Downloading the file
+
+That brings us to download the file. The download link (actual URL) will look like this:
+
+```
+https://XXXX.s3.amazonaws.com/XXX/YEAR/MONTH/DATE/{file_name}?x-request-Id={signature}
+```
+
+Examples: 
+
+```
+https://a206464-bulk-custom.s3.amazonaws.com/GE-11328/2025/09/16/TESTDEVDATALIBRARY2025-09-16T13%3A00%3A00.000-04%3A00?x-request-Id=signature 
+```
+
+An application must use the entire URL **exactly as it is** to download a bulk file. **Do not change anything in the link, or the download will fail due to a signature mismatch error.**
+
+**Note**: 
+- If you cannot download the file, please wait for a while and then retry download the file from the URL. Please do not flush the download requests. 
+
+To download an actual bulk file, click on the  **Step 4: Download a file** request and then click on the **Send* button.
+
+![alt text](images/postman_cfs_11.png "Step 4: Downloading the file")
+
+The file will be downloaded and the content will be displayed on the Postman result.
+
+That covers how to download a bulk file via the RDP CFS API.
+
+### Step 5: Refresh Token with RDP APIs
+
+My next point is how to extend the login session with RDP. Before the session expires (check the **expires_in** parameter, in seconds) , an application needs to request a new access token. To do this, it must send a Refresh Grant request to the RDP Authentication service. This ensures the app can continue making requests to the platform without interruption.
+
+You can refresh token via the **/auth/oauth2/v1/token** endpoint (the same one as initial login request), and it must include:
+
+- Refresh Token: The current Refresh Token value from the previous authentication
+- Client ID (**AppKey**): A unique ID for your app, created using the App Key Generator. Keep it private.
+- Grant Type: Use **refresh_token** to indicate you’re requesting a new access token.
+
+To refresh the token, click on the **Step 5: Refresh Access Token using Refresh Token** request and click on the **Send** button.
+
+![alt text](images/postman_cfs_12.png "Step 5: Refresh Token with RDP APIs")
+
+#### Caution: API Limit
+
+The RDP Authentication service has the API limit described on the [RDP APIs: Limitations and Guidelines for the RDP Authentication Service](https://developers.lseg.com/en/article-catalog/article/limitations-and-guidelines-for-the-rdp-authentication-service) article.  If the application flushes the authentication request messages (both **password** and **refresh_token** grant_type) beyond the limit, the account will be blocked by the API Gateway. 
+
+Once the request is successful, you’ll receive a response with **access_token**, **refresh_token**, and **expires_in** information. An application must keep those value for the next Refresh Token and API calls. This Postman request also uses the **Scripts** feature to keep these information automatically.
+
+### Step 6: Revoke Token to ending the session.
+
+We’re now at the final step: cleaning up resources. This step makes sure that when a user logs out, switches accounts, or closes an application, that application tells the system its access tokens are no longer needed. By doing this, the system can safely remove any related data (like session details) and close the permissions that were granted earlier.
+
+The **/auth/oauth2/v1/revoke** endpoint requires the following HTTP Header and Credential parameter information:
+
+- Header: 
+    * Authorization = **Basic <App Key+":" in Base64 format>**
+
+- Body parameter
+    * token: The current **Access Token** value from the previous RDP Authentication call
+
+Please be noticed
+  - The **":"** string after the **App Key**. 
+  -  *the space* between the **Basic** and **App Key+":" in Base64** values.
+  - The */revoke* endpoint does not use the **password** in a Basic Authorization, so we need to send empty password in **AppKey:** format.
+
+To revoke the token, click on the **Step 6: Revoke Access Token** request. On the request's **Authorization** tab, you see that the **Auth Type** is **Basic Auth** and we set just the **APP_KEY** information to the username. The Postman converts it <App Key+":" in Base64 format> format for us.
+
+![alt text](images/postman_cfs_13.png "Step 6: Revoke Token to ending the session - Auth Setting")
+
+Then click on the **Send** button to send a request. Please note that the revoke endpoint did not send any data response to an application. It just send empty message with [HTTP status 200](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/200) to an application.
+
+![alt text](images/postman_cfs_14.png "Step 6: Revoke Token to ending the session - Revoke success")
+
+Now your access token is deactivated and cannot be used in any RDP APIs calls. 
+
+That’s all I have to say about the TM3 bulk file via RDP CFS API workflow.
+
+## Postman Code Source Generating
+
+One important feature of the Postman application is converting an API request into code snippet. This feature lets developers generate the source code for selected request to various programming languages. 
+
+To generating the source code, click on the request that you need. then select **</>**Code icon Code in the right sidebar. The list of programming languages and variant (libraries) will be shown as an image below.
+
+![alt text](images/postman_cfs_15.png "Generating Source Code")
+
+I am demonstrating with the **Step 1: Get Access Token using Password Grant (Machine ID)** request and generate the [R](https://www.r-project.org/) code for login.
+
+![alt text](images/postman_cfs_16.png "Generating Step 1 Source Code in R")
+
+You can choose other programming languages like [C#](https://learn.microsoft.com/en-us/dotnet/csharp/), like an example from the **Step 3: Get the actual file URL on the Cloud** below.
+
+![alt text](images/postman_cfs_17.png "Generating Step 3 Source Code in C Sharp")
+
+Please find more detail about the code snippet generating feature on the [Postman website](https://learning.postman.com/docs/sending-requests/create-requests/generate-code-snippets/).
+
+## Troubleshooting
+
+**Question:** I got "token expired", "Unauthorized" error message when I send a request message to RDP.
+
+![alt text](images/postman_cfs_18.png "Token Expired")
+
+**Answer**: The error message means your *access token* is already expired and cannot be used in data request calls anymore. 
+
+If the RDP got a request message with expired access token, it returns this message with [HTTP Status 401](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/401) to an application. An application needs to refresh access token (step 5) or re-request access token (step 1) to get a new valid access token.
+
+Please see the list of others common issues and their answers on [CFS Bulk File/TM3 Q&A](https://community.developers.refinitiv.com/categories/cfs-bulk-file-tm3) forum.
+
+## Next Steps
+
+That brings me to the end of this CFS API workflow project. The CFS API is a powerful API that allows developers to download the content file dynamically via a straightforward sequence of HTTP RESTful API calls. The demonstration code is written in C# but the concept of the API calls steps are the same for other programming languages.
+
+At the same time, the [Delivery Platform (RDP) APIs](https://developers.lseg.com/en/api-catalog/refinitiv-data-platform/refinitiv-data-platform-apis) provide various LSEG data and content for developers via an easy-to-use Web-based API. The APIs are easy to integrate into any application and platform that supports the HTTP protocol and JSON message format. 
+
+You may interested in the following resources for more detail about the CFS data usage:
+
+- [A Step By Step Guide for Getting Municipal Market Monitor (TM3) Bulk File Using C#](https://developers.lseg.com/en/article-catalog/article/a-step-by-step-guide-for-tm3-bulk-file-csharp)
+- [A Step-By-Step Workflow Guide for any Bulk Files with Client File Store (CFS) API](https://developers.lseg.com/en/article-catalog/article/a-step-by-step-workflow-guide-for-rdp-client-file-store--cfs--ap)
+- [How to use File Notification Message Distribution for any Bulk Files with the Client File Store (CFS) Service](https://developers.lseg.com/en/article-catalog/article/how-to-use-file-notification-message-distribution-with-the-cfs-s)
+
+And much more on the [Developer Portal](https://developers.lseg.com/en) website.
+
+## <a id="references"></a>References
+
+For further details, please check out the following resources:
+
+- [Delivery Platform (RDP) APIs page](https://developers.lseg.com/en/api-catalog/refinitiv-data-platform/refinitiv-data-platform-apis) on the [LSEG Developer Community](https://developers.lseg.com/) website.
+- [RDP APIs Playground page](https://apidocs.refinitiv.com/Apps/ApiDocs).
+- [RDP APIs: Introduction to the Request-Response API](https://developers.lseg.com/en/api-catalog/refinitiv-data-platform/refinitiv-data-platform-apis/tutorials#introduction-to-the-request-response-api).
+- [RDP APIs: Authorization - All about tokens](https://developers.lseg.com/en/api-catalog/refinitiv-data-platform/refinitiv-data-platform-apis/tutorials#authorization-all-about-tokens).
+- [Limitations and Guidelines for the RDP Authentication Service](https://developers.lseg.com/en/article-catalog/article/limitations-and-guidelines-for-the-rdp-authentication-service) article.
+- [Getting Started with Data Platform](https://developers.lseg.com/en/article-catalog/article/getting-start-with-refinitiv-data-platform) article.
+- [CFS API User Guide](https://developers.lseg.com/en/api-catalog/refinitiv-data-platform/refinitiv-data-platform-apis/documentation#cfs-api-user-guide).
+- [A Step-By-Step Workflow Guide for any Bulk Files with Client File Store (CFS) API](https://developers.lseg.com/en/article-catalog/article/a-step-by-step-workflow-guide-for-rdp-client-file-store--cfs--ap)
+- [How to use File Notification Message Distribution for any Bulk Files with the Client File Store (CFS) Service](https://developers.lseg.com/en/article-catalog/article/how-to-use-file-notification-message-distribution-with-the-cfs-s)
+- [A Step By Step Guide for Getting Municipal Market Monitor (TM3) Bulk File Using C#](https://developers.lseg.com/en/article-catalog/article/a-step-by-step-guide-for-tm3-bulk-file-csharp)
+
+For any questions related to Delivery Platform APIs, please use the  on the [Developers Community Q&A page](https://community.developers.refinitiv.com/).
+
+
+
+

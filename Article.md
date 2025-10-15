@@ -282,7 +282,7 @@ If there are more than 100 entries, the response will include a special field ca
 
 ![alt text](images/postman_cfs_8.png "nextLink example")
 
-You can get this **@nextLink** value from the **/file-store/v1/file-sets?bucket=bulk-Custom&packageId={packageId}&pageSize=100&modifiedSince={modifiedSince}** endpoint response message as follow.
+Once you got the **@nextLink**, you can append it to **https://api.refinitiv.com:443** base URL endpoint and request the next (up to 100) data entries.
 
 ![alt text](images/postman_cfs_9.png "Query for nextLink to get more data entries")
 

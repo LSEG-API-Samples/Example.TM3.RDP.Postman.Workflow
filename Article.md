@@ -19,7 +19,9 @@ This article is a simplify version of my previous article, [A Step-By-Step Workf
 
 The actual Bulk files are hosted on the Cloud (currently supports only [Amazon S3](https://aws.amazon.com/s3)). 
 
-Please note that this Postman collection is intended for demonstration purposes only. It is **not optimized for production use** and **does not support Insomnia application**.
+Please note that this Postman collection is intended for demonstration purposes only. It is **not optimized for production use**.
+
+The collections and environment files have been tested on Postman Enterprise and Insomnia version 11.1.0.
 
 ## Introduction to Postman
 
@@ -416,7 +418,9 @@ If the RDP got a request message with expired access token, it returns this mess
 
 **Question:** I want to use Insomnia application for testing.
 
-**Answer**: Unfortunately, this Postman collection supports the Postman application only.
+**Answer**: This Postman collection can be run on Insomnia too. I have tested it with the Insomnia version 11.1.0.
+
+![alt text](images/insomnia.png "Insomnia supported")
 
 Please see the list of others common issues and their answers on [CFS Bulk File/TM3 Q&A](https://community.developers.refinitiv.com/categories/cfs-bulk-file-tm3) forum.
 
